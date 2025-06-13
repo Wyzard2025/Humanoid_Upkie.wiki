@@ -84,7 +84,14 @@ Configure your qdd100 and mj25208 actuators as follows:
 | qdd100 | 4       | Right hip    |
 | qdd100 | 5       | Right knee   |
 | mj5208 | 6       | Right wheel  |
-
+| qdd100 | 7       | L Shoulder-1 |
+| qdd100 | 8       | L Shoulder-2 |
+| qdd100 | 9       | L Elbow-1    |
+| qdd100 | 10      | L Elbow-2    |
+| qdd100 | 11      | R Shoulder-1 |
+| qdd100 | 12      | R Shoulder-2 |
+| qdd100 | 13      | R Elbow-1    |
+| qdd100 | 14      | R Elbow-2    |
 <sub>Ask questions about this step in [Hardware discussions](https://github.com/upkie/upkie/discussions/categories/hardware).</sub>
 
 ## 4.5) Connect and test the left hip
